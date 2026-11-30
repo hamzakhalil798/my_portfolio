@@ -26,10 +26,10 @@ function Project() {
   const projects = [
     {
       video: carboothVideo,
-      title: "Carbooth Virtual 360",
-      desc: "Built an AI pipeline that turns just 4 car photos into a life-like 360 spin video, no turntable needed. Generates every in-between angle for dealership listings, ads and social posts.",
+      title: "Carbooth: AI Car Photo Editing SaaS",
+      desc: "Live AI SaaS that turns raw car photos into studio-quality, dealership-ready images with background removal, shadow generation and plate blurring. Built end to end: React frontend, FastAPI backend, PostgreSQL/Redis, and secure token-based + Google OAuth. Trained the classification, segmentation and detection models behind the pipeline.",
       isImage: false,
-      link: "https://www.carbooth.ai/virtual-360",
+      link: "https://www.carbooth.ai/",
     },
     {
       video: soccerVideo,
