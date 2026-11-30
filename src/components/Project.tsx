@@ -8,6 +8,8 @@ import bgremove from "../assets/images/bgremove.jpg";
 
 import "../assets/styles/Project.scss";
 
+const carboothVideo = "https://www.carbooth.ai/assets/360/car-a-360.mp4";
+
 function Project() {
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -22,6 +24,13 @@ function Project() {
 
   // ✅ Projects
   const projects = [
+    {
+      video: carboothVideo,
+      title: "Carbooth Virtual 360",
+      desc: "Built an AI pipeline that turns just 4 car photos into a life-like 360 spin video, no turntable needed. Generates every in-between angle for dealership listings, ads and social posts.",
+      isImage: false,
+      link: "https://www.carbooth.ai/virtual-360",
+    },
     {
       video: soccerVideo,
       title: "Sports Analytics Pipelines",
@@ -67,7 +76,20 @@ function Project() {
         {projects.map((proj, index) => (
           <div className="project" key={index}>
             {/* Title on top */}
-            <h2 className="project-title">{proj.title}</h2>
+            <h2 className="project-title">
+              {proj.link ? (
+                <a
+                  href={proj.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "inherit", textDecoration: "none" }}
+                >
+                  {proj.title}
+                </a>
+              ) : (
+                proj.title
+              )}
+            </h2>
 
             {/* Video or Image */}
             {proj.isImage ? (
