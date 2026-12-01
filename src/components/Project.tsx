@@ -7,7 +7,7 @@ import defectDetectionVideo from "../assets/videos/defect_detection.mp4";
 import bgremove from "../assets/images/bgremove.jpg";
 import bodymeasure from "../assets/images/measurements_blur.jpg";
 import "../assets/styles/Project.scss";
-import safedriving from "../assets/videos/speed_limiter.mov";
+import safedriving from "../assets/videos/speed_limiter.mp4";
 const carboothVideo = "https://www.carbooth.ai/assets/360/car-a-360.mp4";
 
 function Project() {
