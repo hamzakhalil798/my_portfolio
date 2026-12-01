@@ -41,12 +41,13 @@ function Project() {
     // linkLabel: "Read case study",
   },
 
-    {
-      video: quizgen,
-      title: "Quiz Generator",
-      desc: "Built an automated quiz system using n8n, LLMs, and a vector database for semantic retrieval and dynamic question generation from company documents.",
-      isImage: false,
-    },
+{
+  video: quizgen,
+  title: "AI Policy Quiz Generator for Banking",
+  desc: "Built for a banking client to test how well employees, especially new hires, know the bank's internal policies. The system reads the bank's policy documents, retrieves the relevant sections with semantic search, and uses an LLM to generate quiz questions grounded in them. HR gets fresh, accurate quizzes without writing questions by hand, and the questions stay in sync when policies change. Orchestrated with n8n.",
+  tech: ["n8n", "LLM", "RAG", "Vector DB"],
+  isImage: false,
+},
 
 {
   video: bodymeasure,
