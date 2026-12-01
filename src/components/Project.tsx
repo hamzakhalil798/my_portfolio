@@ -4,7 +4,6 @@ import any2english from "../assets/videos/any2english.mp4";
 import soccerVideo from "../assets/videos/soccer.mp4";
 import idcard from "../assets/videos/id_card_demo.mp4";
 import defectDetectionVideo from "../assets/videos/defect_detection.mp4";
-import bgremove from "../assets/images/bgremove.jpg";
 import bodymeasure from "../assets/images/measurements_blur.jpg";
 import "../assets/styles/Project.scss";
 import safedriving from "../assets/videos/speed_limiter.mp4";
