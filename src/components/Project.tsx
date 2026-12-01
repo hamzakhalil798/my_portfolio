@@ -2,7 +2,7 @@ import React, { useRef, useState } from "react";
 import quizgen from "../assets/videos/quizgen.mp4";
 import any2english from "../assets/videos/any2english.mp4";
 import soccerVideo from "../assets/videos/soccer.mp4";
-import idcard from "../assets/videos/idcard.mp4";
+import idcard from "../assets/videos/id_card_demo.mp4";
 import defectDetectionVideo from "../assets/videos/defect_detection.mp4";
 import bgremove from "../assets/images/bgremove.jpg";
 import bodymeasure from "../assets/images/measurements_blur.jpg";
@@ -64,18 +64,14 @@ function Project() {
   tech: ["TensorFlow", "DRAEM", "Anomaly Detection", "Deep Learning", "OpenCV"],
   isImage: false,
 },
-    {
-      video: idcard,
-      title: "ID Card Detection App",
-      desc: "Built a Flutter app for on-device ID detection, perspective transformation (OpenCV), quality checks (blur/glare), and information extraction (OCR).",
-      isImage: false,
-    },
-    {
-      video: bgremove,
-      title: "Background Removal Android App",
-      desc: "Developed a Java-based Android app using a quantized PyTorch Mobile model (TorchScript) for efficient, on-device background removal.",
-      isImage: true,
-    },
+{
+  video: idcard,
+  title: "On-Device ID Card Capture App",
+  desc: "Enterprises that verify identity from photos get unusable captures: glare, blur, and cards cut off at the edges. I built an Android demo product for MNC integration that guides the user in real time. A custom model trained on an in-house ID card dataset finds the card. The app detects glare, waits for a steady camera to avoid blur, and checks the card fits the frame before it captures. Perspective transformation then flattens the image into a clean, document-ready scan. Everything runs on-device, so no ID data leaves the phone and it works with poor connectivity.",
+  tech: ["Android", "Kotlin", "CameraX", "OpenCV", "PyTorch Mobile", "Custom Dataset"],
+  isImage: false,
+},
+
     
     {
       video: any2english,
