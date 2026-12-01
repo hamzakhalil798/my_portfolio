@@ -7,7 +7,7 @@ import defectDetectionVideo from "../assets/videos/defect_detection.mp4";
 import bgremove from "../assets/images/bgremove.jpg";
 import bodymeasure from "../assets/images/measurements_blur.jpg";
 import "../assets/styles/Project.scss";
-
+import safedriving from "../assets/videos/speed_limiter.mov";
 const carboothVideo = "https://www.carbooth.ai/assets/360/car-a-360.mp4";
 
 function Project() {
@@ -64,14 +64,22 @@ function Project() {
   tech: ["TensorFlow", "DRAEM", "Anomaly Detection", "Deep Learning", "OpenCV"],
   isImage: false,
 },
-{
+
+    {
   video: idcard,
-  title: "On-Device ID Card Capture App",
-  desc: "Enterprises that verify identity from photos get unusable captures: glare, blur, and cards cut off at the edges. I built an Android demo product for MNC integration that guides the user in real time. A custom model trained on an in-house ID card dataset finds the card. The app detects glare, waits for a steady camera to avoid blur, and checks the card fits the frame before it captures. Perspective transformation then flattens the image into a clean, document-ready scan. Everything runs on-device, so no ID data leaves the phone and it works with poor connectivity.",
-  tech: ["Android", "Kotlin", "CameraX", "OpenCV", "PyTorch Mobile", "Custom Dataset"],
+  title: "On-Device ID Card Capture App (POC)",
+  desc: "Enterprises that verify identity from photos get unusable captures: glare, blur, and cards cut off at the edges. I built this proof of concept Flutter app for MNC integration to guide the user in real time. A custom model trained on an in-house ID card dataset finds the card. The app detects glare, waits for a steady camera to avoid blur, and checks the card fits the frame before it captures. Perspective transformation then flattens the image into a clean, document-ready scan. Privacy was a requirement, so everything runs on-device: no ID data leaves the phone, and it works with poor connectivity.",
+  tech: ["Flutter", "OpenCV", "PyTorch Mobile", "Custom Dataset"],
   isImage: false,
 },
-
+{
+  video: safedriving,
+  title: "AI Safe Driving Assistant (POC)",
+  desc: "Driver fatigue is a leading cause of road accidents, and navigation apps do nothing to catch it. I built this proof of concept Flutter app that watches the driver's eyes through the front camera and uses eye tracking and blink pattern analysis to detect drowsiness, microsleeps and loss of road attention. When it detects danger, it alerts the driver with sound and vibration. In an emergency it sends the driver's live GPS location and speed to family contacts. Privacy was a requirement, so the camera monitoring runs fully on-device and no video leaves the phone.",
+  tech: ["Flutter", "MediaPipe", "Eye Tracking", "GPS", "Firebase"],
+  isImage: false,
+},
+    
     
     {
       video: any2english,
