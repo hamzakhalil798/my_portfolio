@@ -5,7 +5,7 @@ import soccerVideo from "../assets/videos/soccer.mp4";
 import idcard from "../assets/videos/idcard.mp4";
 import defectDetectionVideo from "../assets/videos/defect_detection.mp4";
 import bgremove from "../assets/images/bgremove.jpg";
-
+import bodymeasure from "../assets/images/measurements_blur.jpg";
 import "../assets/styles/Project.scss";
 
 const carboothVideo = "https://www.carbooth.ai/assets/360/car-a-360.mp4";
@@ -47,6 +47,16 @@ function Project() {
       desc: "Built an automated quiz system using n8n, LLMs, and a vector database for semantic retrieval and dynamic question generation from company documents.",
       isImage: false,
     },
+
+{
+  video: bodymeasure,
+  title: "AI Body Measurement & Size Recommendation",
+  desc: "Online shoppers get ill-fitting clothes because size charts vary across brands, which drives returns. I built a computer vision system that takes a single photo and extracts full-body measurements (chest, waist, hip, shoulder width, shirt and pant length) with no tape measure. Shopping platforms plug it in through a REST API, and shoppers get an instant size recommendation for any garment.",
+  tech: ["MediaPipe", "Pose Estimation", "OpenCV", "Python", "REST API", "Deep Learning"],
+  isImage: true,
+},
+
+    
     {
       video: any2english,
       title: "Any2English Dubbing Tool",
