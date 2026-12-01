@@ -31,12 +31,16 @@ function Project() {
       isImage: false,
       link: "https://www.carbooth.ai/",
     },
-    {
-      video: soccerVideo,
-      title: "Sports Analytics Pipelines",
-      desc: "Developed automated pipelines (Python/C++) for ball tracking and dynamic zooming. Deployed GPU-accelerated C++ on Jetson Nano and containerized with Docker.",
-      isImage: false,
-    },
+  {
+    video: soccerVideo,
+    title: "AI Automated Soccer Camera Tracking",
+    desc: "Amateur clubs can't afford camera crews, so match footage misses the action. I built a system in C++ that detects players and the ball in real time and drives automatic pan and zoom to follow play. Optimized with quantization (TensorRT on Jetson Nano) and deployed on both Jetson Nano and Orange Pi, it runs fully offline with low latency, with no cloud and no camera operator.",
+    tech: ["YOLO", "TensorRT", "Jetson Nano", "Orange Pi", "OpenCV", "Python", "C++", "Docker"],
+    isImage: false,
+    // link: "https://miraaisol.com/",
+    // linkLabel: "Read case study",
+  },
+
     {
       video: quizgen,
       title: "Quiz Generator",
