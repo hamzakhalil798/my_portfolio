@@ -57,19 +57,13 @@ function Project() {
   isImage: true,
 },
 
-    
-    {
-      video: any2english,
-      title: "Any2English Dubbing Tool",
-      desc: "Developed a multi-lingual video to English dubbing tool with lip sync using Whisper (translation), Tortoise TTS (speech), and Wav2Lip (lip sync).",
-      isImage: false,
-    },
-    {
-      video: defectDetectionVideo,
-      title: "Anomaly Detection (DRAEM)",
-      desc: "Implemented the DRAEM model (TensorFlow), a deep learning approach for surface anomaly detection using reconstruction-based embedding.",
-      isImage: false,
-    },
+{
+  video: defectDetectionVideo,
+  title: "AI Fabric Defect Detection for Factory Inspection",
+  desc: "Built for a factory outlet that inspects cloth on a conveyor belt, where defects were being caught by eye. I implemented the DRAEM anomaly detection model in TensorFlow to find surface defects automatically. It is trained on defect-free fabric and learns to reconstruct normal texture, so anything that doesn't match gets flagged and located, even defect types it has never seen.",
+  tech: ["TensorFlow", "DRAEM", "Anomaly Detection", "Deep Learning", "OpenCV"],
+  isImage: false,
+},
     {
       video: idcard,
       title: "ID Card Detection App",
@@ -82,6 +76,14 @@ function Project() {
       desc: "Developed a Java-based Android app using a quantized PyTorch Mobile model (TorchScript) for efficient, on-device background removal.",
       isImage: true,
     },
+    
+    {
+      video: any2english,
+      title: "Any2English Dubbing Tool",
+      desc: "Developed a multi-lingual video to English dubbing tool with lip sync using Whisper (translation), Tortoise TTS (speech), and Wav2Lip (lip sync).",
+      isImage: false,
+    },
+    
   ];
 
   return (
